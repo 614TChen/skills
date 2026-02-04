@@ -99,6 +99,10 @@ skills/sam3-data-processing/
 
 **下载地址：** [https://modelscope.cn/models/facebook/sam3](https://modelscope.cn/models/facebook/sam3)
 
+## 安装依赖
+
+参考： https://github.com/facebookresearch/sam3/tree/main
+
 ## 注意事项
 
 - 脚本需在项目根目录执行
